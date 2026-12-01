@@ -30,24 +30,24 @@
       "sha256": "6f4047cdbf6953cf5d9b38c4ccd6da7bc6f1acb91b7a87134f25d5b8f5d2408b"
     },
     "https://ruleset.skk.moe/Clash/domainset/apple_cdn.txt": {
-      "last_updated": "2026-08-26T17:57:49.006Z",
+      "last_updated": "2026-11-30T09:44:06.044Z",
       "name": "sukka:domainset/apple_cdn.txt",
-      "sha256": "353e7f1244fe816019036274f13762ecaf25c29b3f4a01ab952fc3f1281626d3"
+      "sha256": "8baeaa965e91b8109f013da0e986aaa2c4b774ae73fd4e7bd0c0cc312de6d47d"
     },
     "https://ruleset.skk.moe/Clash/domainset/reject.txt": {
-      "last_updated": "2026-11-29T23:06:45.161Z",
+      "last_updated": "2026-12-01T08:33:55.255Z",
       "name": "sukka:domainset/reject.txt",
-      "sha256": "d4fb6000572be55bc9a092aa9acb2cdfe55929959c32b89754397d78ece93e00"
+      "sha256": "09526db45fae6701a20d3c38ba87d4744dd8c7ccdea1ddf85bb95a731f2b4910"
     },
     "https://ruleset.skk.moe/Clash/domainset/reject_extra.txt": {
-      "last_updated": "2026-11-29T23:06:45.162Z",
+      "last_updated": "2026-12-01T08:33:55.256Z",
       "name": "sukka:domainset/reject_extra.txt",
-      "sha256": "9cfa3726d5b9c0a1522beba18ac50c56356ff98c7eba7ef4126aeb6d019b953a"
+      "sha256": "b921f037768bf4197abb2c7da42c143ca4c11f060ff09f1e9de5294f97b4c75f"
     },
     "https://ruleset.skk.moe/Clash/domainset/reject_phishing.txt": {
-      "last_updated": "2026-11-29T23:06:45.162Z",
+      "last_updated": "2026-12-01T08:33:55.256Z",
       "name": "sukka:domainset/reject_phishing.txt",
-      "sha256": "a6014e5eb435daf51b3b4260c120e89bb388b9cb30b835d25e877bc6cd659f15"
+      "sha256": "43fa198c3cab571130f92cff8c6561b3e20cf6ecfe816444cd90d76f29c46993"
     },
     "https://ruleset.skk.moe/Clash/domainset/reject_sukka.txt": {
       "last_updated": null,
@@ -55,19 +55,19 @@
       "sha256": "3ed8b018cfb4c387c4d6642bffd935a0b2c5dade3f1df49d97e1d4c3611a12ee"
     },
     "https://ruleset.skk.moe/Clash/ip/apple_services.txt": {
-      "last_updated": "2026-08-05T12:33:04.392Z",
+      "last_updated": "2026-11-30T09:44:05.904Z",
       "name": "sukka:ip/apple_services.txt",
-      "sha256": "1bd5ce680fc1a4858e44e0b402abe9319181d6486a45d1b9196bfd4b44a5c5b8"
+      "sha256": "d0b84d31025e401ae95ad1a3a880f80ad3a38d2f1bc568a8b7f45f33ff92bb87"
     },
     "https://ruleset.skk.moe/Clash/ip/lan.txt": {
-      "last_updated": "2026-08-05T12:33:04.394Z",
+      "last_updated": "2026-11-30T09:44:05.906Z",
       "name": "sukka:ip/lan.txt",
-      "sha256": "0866aadd6e3a726914b2db4f001c00a2df739bf7639795b475aef4ab3f676806"
+      "sha256": "ffd194e4fc600069f9142e05a760bb39c2d1a51962b16544ca155d7b8e0ef658"
     },
     "https://ruleset.skk.moe/Clash/ip/stream.txt": {
-      "last_updated": "2026-08-05T12:33:03.807Z",
+      "last_updated": "2026-11-30T09:44:05.577Z",
       "name": "sukka:ip/stream.txt",
-      "sha256": "e99e1e589e7bb2c92f9f68dbfed59e3e1182adfb78eeedb8d74d62b5156dc348"
+      "sha256": "1cd4c282a8d98f9e2b496a018cd4562028d926bc1f0565c8a64ad605a601dcd8"
     },
     "https://ruleset.skk.moe/Clash/ip/stream_biliintl.txt": {
       "last_updated": "2025-01-17T12:44:34.353Z",
@@ -75,34 +75,34 @@
       "sha256": "3374bd8c037a5e97cf93540ea75e3b84afbf84d5be1e08c4529dd813af4313ce"
     },
     "https://ruleset.skk.moe/Clash/ip/stream_eu.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.579Z",
       "name": "sukka:ip/stream_eu.txt",
-      "sha256": "a68eb796f1b1044f78b15c8782782dfd88bb33454e2cc89c2ce00c56e8b39f88"
+      "sha256": "ada9df385dcc759afbb4fa98092616dee5eec2eac55f27218a380ba9ea7bfdcc"
     },
     "https://ruleset.skk.moe/Clash/ip/stream_hk.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.579Z",
       "name": "sukka:ip/stream_hk.txt",
-      "sha256": "63137a000c89bb5ae5679ff91c14808ca41d6da5c09064f4e29079b8c3bb60a7"
+      "sha256": "a5dd25cb5bf6f063c216c31f813912134a70b752d24f803ff54a7974414364d3"
     },
     "https://ruleset.skk.moe/Clash/ip/stream_jp.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.579Z",
       "name": "sukka:ip/stream_jp.txt",
-      "sha256": "69b1b205209c2694fcea0eeaa37560999406943aa7e21302d816acbfea55dd13"
+      "sha256": "30ce1477c8151051a3fee6356af13b7cb37bd2d9224e197b47452c716fb9178c"
     },
     "https://ruleset.skk.moe/Clash/ip/stream_kr.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.579Z",
       "name": "sukka:ip/stream_kr.txt",
-      "sha256": "4af571f5c42708cecbb7fcd2e5a699731b376c4cbf7d01eb726d896fdcb76810"
+      "sha256": "e97cd992d3e4a89604547d98bb7808a10dd2b7fd0c465a8d6468685f75af1e20"
     },
     "https://ruleset.skk.moe/Clash/ip/stream_tw.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.579Z",
       "name": "sukka:ip/stream_tw.txt",
-      "sha256": "875e3fe79abca6702bbe96d7859cf7a163c6328fcc21928f30627dc3cf16ea0d"
+      "sha256": "5a9627fd8e63b5f097c446dd3eecb10ec7e8c0a1a436561bb592befffc2cb85d"
     },
     "https://ruleset.skk.moe/Clash/ip/stream_us.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.579Z",
       "name": "sukka:ip/stream_us.txt",
-      "sha256": "8362f4a41e9c0e9f3f03305de97ef3c3f5a66a663703cd4a49f858f7c8ca5846"
+      "sha256": "a9fb3a68f03af515a3b6d1ede0ef9ebae9d4f2f646ca3b8565fcee051363994a"
     },
     "https://ruleset.skk.moe/Clash/ip/telegram.txt": {
       "last_updated": "2026-08-13T14:34:35.340Z",
@@ -110,64 +110,64 @@
       "sha256": "27f6bab896e98ec9631fd187ff5147fb101260fc7a322c0dc994bbd27ed0a81f"
     },
     "https://ruleset.skk.moe/Clash/ip/telegram_asn.txt": {
-      "last_updated": "2026-08-05T12:33:04.398Z",
+      "last_updated": "2026-11-30T09:44:05.908Z",
       "name": "sukka:ip/telegram_asn.txt",
-      "sha256": "d6d8f75ed1cae4c7de00c86a834c5f630abbc614f28f50f0a63e741ffa8d2cf9"
+      "sha256": "1c2a574b369dd7d7762e0c196983c9c45f2b666f17209474c46d0577aec4e298"
     },
     "https://ruleset.skk.moe/Clash/non_ip/ai.txt": {
-      "last_updated": "2026-11-27T12:05:49.767Z",
+      "last_updated": "2026-11-30T09:44:05.908Z",
       "name": "sukka:non_ip/ai.txt",
-      "sha256": "758f4bdae785ff0e48333099c5bf59eacd93286b548ab685bd874a065977f28f"
+      "sha256": "108f79409ce07e312e00308c5e780c507bf91fd360f7f63bfc74ec37af792398"
     },
     "https://ruleset.skk.moe/Clash/non_ip/apple_cn.txt": {
-      "last_updated": "2026-08-05T12:33:04.400Z",
+      "last_updated": "2026-11-30T09:44:05.910Z",
       "name": "sukka:non_ip/apple_cn.txt",
-      "sha256": "a31f9e98c5a4fdd585a7c78b6f3a1994015ab54a57a3d82057bd17f278f6a76f"
+      "sha256": "d3ff77f2cd869f4054f6d0aff4bc1c11c7715e5c28de4f0b8af05602b59c5370"
     },
     "https://ruleset.skk.moe/Clash/non_ip/apple_intelligence.txt": {
-      "last_updated": "2026-08-05T12:33:04.404Z",
+      "last_updated": "2026-11-30T09:44:05.910Z",
       "name": "sukka:non_ip/apple_intelligence.txt",
-      "sha256": "728d4a842e4507e042b929ed599b9a9a3de4e89ba4a29438594470dd40c1a5f8"
+      "sha256": "2fc8b47e9504682238dd197e4f99ad8aef6b1182e450febe991c4c9d527bff03"
     },
     "https://ruleset.skk.moe/Clash/non_ip/apple_services.txt": {
-      "last_updated": "2026-08-05T12:33:04.405Z",
+      "last_updated": "2026-11-30T09:44:05.911Z",
       "name": "sukka:non_ip/apple_services.txt",
-      "sha256": "9c32e8eb6e1d334a85b972791a0afc4b0fc81f57d3a80902a50c9168269f7602"
+      "sha256": "b667482fb6d54a362d366f64c8cbc7156666e86a6c3d4e78ebd5d902bfd049a9"
     },
     "https://ruleset.skk.moe/Clash/non_ip/direct.txt": {
-      "last_updated": "2026-08-29T18:37:13.404Z",
+      "last_updated": "2026-11-30T09:44:05.969Z",
       "name": "sukka:non_ip/direct.txt",
-      "sha256": "881e44c53f74bb33e4ef7d132322d44ccfdb9cf403a3598bb4d83e127829343a"
+      "sha256": "c5720abbbe3f61ca16036e1f167bd1370621e6db8bf16a3bcfddd22ee22a29c5"
     },
     "https://ruleset.skk.moe/Clash/non_ip/domestic.txt": {
-      "last_updated": "2026-11-13T09:34:28.808Z",
+      "last_updated": "2026-11-30T09:44:05.969Z",
       "name": "sukka:non_ip/domestic.txt",
-      "sha256": "07283903d62eec93dfcafbdbb05b8dfcf17cc3e3395e2e5808fd1c0b4a09c783"
+      "sha256": "3756984a6ee6a7dcaf070ca3419e003dbe84cbeacf58b397b0e0683c33829210"
     },
     "https://ruleset.skk.moe/Clash/non_ip/global.txt": {
-      "last_updated": "2026-10-30T12:53:49.104Z",
+      "last_updated": "2026-11-30T13:39:50.116Z",
       "name": "sukka:non_ip/global.txt",
-      "sha256": "5843701a35c5b2cc4d00b693d2e8a8c67a016cc8a10480e2a4aee625e0426c3d"
+      "sha256": "3d89abdbd8b862bc45a3a7081f3f582fb9c7a0237ab50870baad5708d46712df"
     },
     "https://ruleset.skk.moe/Clash/non_ip/lan.txt": {
-      "last_updated": "2026-08-05T12:33:04.538Z",
+      "last_updated": "2026-11-30T09:44:05.973Z",
       "name": "sukka:non_ip/lan.txt",
-      "sha256": "de25958cecccfeb384d58d989ed407f8160575e4aa9a047f9d954eaef68788ae"
+      "sha256": "68963030d848916178bef6f392d611e307b38eae147bf5ab416f43ebe008922d"
     },
     "https://ruleset.skk.moe/Clash/non_ip/microsoft.txt": {
-      "last_updated": "2026-08-05T12:33:04.409Z",
+      "last_updated": "2026-11-30T09:44:05.916Z",
       "name": "sukka:non_ip/microsoft.txt",
-      "sha256": "1cc7293548c9f251adf9e373a57bfef3501f6e6756d8234aed5415a5ead4e439"
+      "sha256": "3de90401acbd7b9d4ea9cd4b81569ad719060530e7018a0ad5b4aa26d8341f76"
     },
     "https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt": {
-      "last_updated": "2026-10-15T09:44:20.301Z",
+      "last_updated": "2026-11-30T09:44:07.098Z",
       "name": "sukka:non_ip/microsoft_cdn.txt",
-      "sha256": "6c65a1a343202aeab12279c427d72bf8f1508629d6b906f39accbe76fe58434e"
+      "sha256": "60aae448fe370fd655f2670254a38d9ab28674e51402f9bb41474aaad88f4dce"
     },
     "https://ruleset.skk.moe/Clash/non_ip/stream.txt": {
-      "last_updated": "2026-08-05T12:33:03.807Z",
+      "last_updated": "2026-11-30T09:44:05.577Z",
       "name": "sukka:non_ip/stream.txt",
-      "sha256": "87152d51177a81caaa49baaa8b776810abed514443d27f3312b48a514e14ce5e"
+      "sha256": "0f159cee1cc0b182d159f0cac537e78fcc6c1da50889cd7e6536fbd3f8843e70"
     },
     "https://ruleset.skk.moe/Clash/non_ip/stream_biliintl.txt": {
       "last_updated": "2025-01-17T12:44:34.353Z",
@@ -175,39 +175,39 @@
       "sha256": "a1a01421c7a697b9bc545d058171139daadfa58554d86c164f97fa5f1a92e34c"
     },
     "https://ruleset.skk.moe/Clash/non_ip/stream_eu.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.579Z",
       "name": "sukka:non_ip/stream_eu.txt",
-      "sha256": "773e400a3cf483b6614743ac203389fef68e76e22a70a7aa4d4837f2a4fdbdd7"
+      "sha256": "25b9c778f9da40fefa28c44f965ce19e2439cc53e1fa30cf77e82d7f78a379db"
     },
     "https://ruleset.skk.moe/Clash/non_ip/stream_hk.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.579Z",
       "name": "sukka:non_ip/stream_hk.txt",
-      "sha256": "bdf7d6d720eed20222adf56f022f3d146bcd90328c82841223fdb14f1ef8c55d"
+      "sha256": "994312995f0e54d63e51ad7b7e64f4e9a0ee8c4c1af4f5d6bf401ef47a12607e"
     },
     "https://ruleset.skk.moe/Clash/non_ip/stream_jp.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.579Z",
       "name": "sukka:non_ip/stream_jp.txt",
-      "sha256": "f5765ab715dfe4e1d1792f85578b5a81f1b98ed7e530020a08bbc15668368ff2"
+      "sha256": "fbf96e995ec2ef3090fe8166245e7a9578f3a96cd13058e822e6e5f263b19179"
     },
     "https://ruleset.skk.moe/Clash/non_ip/stream_kr.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.579Z",
       "name": "sukka:non_ip/stream_kr.txt",
-      "sha256": "ddcd84a02a88430aee0952bfda74a2af93eb3459639b7c8248d2d42fba6ea2a2"
+      "sha256": "ce71fd8529783bc13c36d7fa3335aaed56c153f027b35861a451a423337dbb43"
     },
     "https://ruleset.skk.moe/Clash/non_ip/stream_tw.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.579Z",
       "name": "sukka:non_ip/stream_tw.txt",
-      "sha256": "a2d941a499e8efda0d5d25a1e63029ae3ec2752d825d56efbd12ae58c31befcd"
+      "sha256": "f052dc9ce25821916ef579a275dabb9d47c33385bf15323025d5f9f8eda13d78"
     },
     "https://ruleset.skk.moe/Clash/non_ip/stream_us.txt": {
-      "last_updated": "2026-08-05T12:33:03.808Z",
+      "last_updated": "2026-11-30T09:44:05.578Z",
       "name": "sukka:non_ip/stream_us.txt",
-      "sha256": "9fbe4691708514eaeecea44424b45643c4bf1d1db84b77efe6ef0aa2078c3dd3"
+      "sha256": "3c9c6edbc5c0c4552e0e8d25528ce1f9b41da7710fe12ef397448a1123c8a2ad"
     },
     "https://ruleset.skk.moe/Clash/non_ip/telegram.txt": {
-      "last_updated": "2026-08-05T12:33:04.439Z",
+      "last_updated": "2026-11-30T09:44:05.935Z",
       "name": "sukka:non_ip/telegram.txt",
-      "sha256": "bccbd162554d2cb56b16cdd59fbc2d1abec645bd53c9db18460137ffccbbc2a2"
+      "sha256": "c9a9f62feb3215ac8d3583d4d0666ae3000474fdc0a404b4208d643c0a1724ff"
     }
   }
 }
