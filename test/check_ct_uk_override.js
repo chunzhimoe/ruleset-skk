@@ -125,6 +125,7 @@ assert.equal(result.dns["nameserver-policy"]["+.citi.com"], undefined);
 assert.equal(result.dns["nameserver-policy"]["rule-set:claude"], proxyDns);
 assert.equal(result.dns["nameserver-policy"]["rule-set:grok"], proxyDns);
 assert.equal(result.dns["nameserver-policy"]["rule-set:ai_ip"], undefined);
+assert.equal(result.dns["direct-nameserver-follow-policy"], undefined);
 assert.deepEqual(override(result), result);
 
 const secondSource = fs.readFileSync(path.join(__dirname, "../config/clash-party-ufi2.js"), "utf8");
@@ -183,6 +184,15 @@ assert.deepEqual({
   dns: { ...second.dns, "nameserver-policy": secondPolicies }
 }, result);
 assert.deepEqual(secondOverride(second), second);
+
+const directDnsInput = structuredClone(input);
+directDnsInput.dns["direct-nameserver"] = ["https://223.6.6.6/dns-query"];
+directDnsInput.dns["direct-nameserver-follow-policy"] = false;
+for (const apply of [override, secondOverride]) {
+  const { dns } = apply(directDnsInput);
+  assert.equal(dns["direct-nameserver-follow-policy"], true);
+  assert.deepEqual(dns["direct-nameserver"], directDnsInput.dns["direct-nameserver"]);
+}
 
 const wifiInput = structuredClone(input);
 wifiInput.rules.unshift("RULE-SET,wifi-call-hk,HK Calling", "RULE-SET,wifi-call-uk,UK Calling");

@@ -141,6 +141,10 @@ function main(config) {
       }
     }
     config.dns["nameserver-policy"] = policy;
+    // Mihomo's direct outbounds bypass DNS policies when direct nameservers are configured by default.
+    if (config.dns["direct-nameserver"]?.length) {
+      config.dns["direct-nameserver-follow-policy"] = true;
+    }
   }
 
   if (easyTierRelay) {
