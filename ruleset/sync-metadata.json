@@ -35,19 +35,19 @@
       "sha256": "8baeaa965e91b8109f013da0e986aaa2c4b774ae73fd4e7bd0c0cc312de6d47d"
     },
     "https://ruleset.skk.moe/Clash/domainset/reject.txt": {
-      "last_updated": "2026-12-10T06:49:54.251Z",
+      "last_updated": "2026-12-11T08:30:52.203Z",
       "name": "sukka:domainset/reject.txt",
-      "sha256": "8c832ad528db91d64c456d8fa45f4d00ede3540d713f2c0dcee69709e1f23aa8"
+      "sha256": "caa7e7e242f742910f20fef98bf0b12cfe8832a9a7aae6d2cfbc044b126e24b0"
     },
     "https://ruleset.skk.moe/Clash/domainset/reject_extra.txt": {
-      "last_updated": "2026-12-10T06:49:54.251Z",
+      "last_updated": "2026-12-11T08:30:52.203Z",
       "name": "sukka:domainset/reject_extra.txt",
-      "sha256": "38157ea64409e404a02d04abd8a2f89d3c6f183fe9aed2f6a7aa6bdf7d08a44d"
+      "sha256": "cf2cdbe9a5c49c7541c858511fce30d3a87b420c5eeb4023b1679b48a382362b"
     },
     "https://ruleset.skk.moe/Clash/domainset/reject_phishing.txt": {
-      "last_updated": "2026-12-10T06:49:54.251Z",
+      "last_updated": "2026-12-11T08:30:52.203Z",
       "name": "sukka:domainset/reject_phishing.txt",
-      "sha256": "73da8250874313f309ce93847b78bbdf449a3ef37556926432b0b53296d8be92"
+      "sha256": "95f2250b03b637a94ada159f3a6685dbea83abf57bd7b549b464697d17b052ce"
     },
     "https://ruleset.skk.moe/Clash/domainset/reject_sukka.txt": {
       "last_updated": null,
@@ -160,9 +160,9 @@
       "sha256": "3de90401acbd7b9d4ea9cd4b81569ad719060530e7018a0ad5b4aa26d8341f76"
     },
     "https://ruleset.skk.moe/Clash/non_ip/microsoft_cdn.txt": {
-      "last_updated": "2026-11-30T09:44:07.098Z",
+      "last_updated": "2026-12-10T20:55:39.099Z",
       "name": "sukka:non_ip/microsoft_cdn.txt",
-      "sha256": "60aae448fe370fd655f2670254a38d9ab28674e51402f9bb41474aaad88f4dce"
+      "sha256": "5c57848548b04ed99b524e8dceb9e478f9250347d7422da423794ba1f9eb417d"
     },
     "https://ruleset.skk.moe/Clash/non_ip/stream.txt": {
       "last_updated": "2026-11-30T09:44:05.577Z",
