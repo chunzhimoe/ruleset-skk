@@ -9,3 +9,4 @@
 | 2026-11-20 | [接入英国 Wi-Fi Calling 的 UFI 直连](2026-11-20_ufi-wifi-calling.md) |
 | 2026-11-22 | [扩展 Claude Code 域名、NTP 和 IP 分流](2026-11-22_claude-code-routing.md) |
 | 2026-12-05 | [修复 UFI 覆写的 ChatGPT 和 Grok DNS 分流](2026-12-05_ufi-direct-dns.md) |
+| 2026-12-16 | [GPT 与 Antigravity 经 UFI 分流，更新流量不走 UFI](2026-12-16_ai-ufi-overrides.md) |
